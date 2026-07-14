@@ -18,13 +18,16 @@
             topic: { en: "Introduction to Artificial Intelligence and Everyday Examples." },
             url: { en: "https://wordwall.net/play/115956/399/119" },
             embed_en: `
-                <iframe
-                    src="https://wordwall.net/play/115956/399/119"
-                    width="100%"
-                    height="600"
-                    frameborder="0"
-                    allowfullscreen>
+                <div 
+                style="width:100%;
+                display:flex;
+                flex-direction:column;gap:8px;
+                min-height:635px;">
+                <iframe src="https://wayground.com/embed/quiz/6a55c71b61f4b65141088bd6" 
+                title=" - Wayground" style="flex:1;" 
+                frameBorder="0" allowfullscreen>
                 </iframe>
+                </div>
             `
         },
         {
@@ -32,13 +35,13 @@
             topic: { en: "Basic Data Concepts" },
             url: { en: "https://wordwall.net/play/115957/445/623" },
             embed_en: `
-                <iframe
-                    src="https://wordwall.net/play/115957/445/623"
-                    width="100%"
-                    height="600"
-                    frameborder="0"
-                    allowfullscreen>
-                </iframe>
+                 <iframe 
+                allow="fullscreen;
+                 autoplay; 
+                 allow-top-navigation-by-user-activation" 
+                 allowfullscreen width="795" height="690" frameborder="0" 
+                 src="https://www.educaplay.com/game/29904131-chapter_2_basic_data_concepts.html">
+                 </iframe>
             `
         },
         {
@@ -46,13 +49,14 @@
             topic: { en: "Simple Pattern Recognition and Decision Making" },
             url: { en: "https://wordwall.net/play/115976/676/254" },
             embed_en: `
-                <iframe
-                    src="https://wordwall.net/play/115976/676/254"
-                    width="100%"
-                    height="600"
-                    frameborder="0"
-                    allowfullscreen>
-                </iframe>
+                <iframe 
+               style="max-width:100%" 
+               src="https://wordwall.net/embed/631619124de24043b283457d56ce3612?themeId=48&templateId=36&fontStackId=0" 
+               width="500" 
+               height="380" 
+               frameborder="0" 
+               allowfullscreen>
+               </iframe>
             `
         } ],
     7:[
