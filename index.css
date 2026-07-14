@@ -1,0 +1,408 @@
+ * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+        }
+        h1 {
+            font-weight: 700;
+        }
+
+        h2 {
+            font-weight: 600;
+        }
+
+        .item-link {
+            font-weight: 500;
+        }
+
+        .enter-link {
+            display: inline-block;
+            background-color: #e7ebf3;  
+            color: white;
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 500;
+            transition: 0.3s ease;
+        }
+        
+        .enter-link:hover {
+    background-color: #e7ebf3;  
+    transform: scale(1.05);
+}
+        :root {
+            --primary-color: #4a154b;
+            --secondary-color: #f4f5f6;
+            --accent-color: #ecb22e;
+            --bg-color: #f4f5f6;
+            --text-color: #1d1c1d;
+            --grey-theme: #ffffff;
+        }
+
+        /* --- BODY STYLES --- */
+        body {
+            background-color: var(--grey-theme);
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 12px;
+            transition: background-color 0.3s ease;
+            overflow-x:hidden;
+        }
+
+        body.theme-home {
+            background-color: var(--grey-theme);
+        }
+        body.theme-inner {
+            background-color: var(--bg-color);
+        }
+
+        /* --- CONTAINER STYLES --- */
+        .app-container {
+            width: 100%;
+            max-width: 600px;
+            background: white;
+            padding: 25px 20px;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+            text-align: center;
+            margin-top: 10px;
+            position: relative;
+            min-height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+.csr-text-box {
+    color: white;
+    margin:5px 0;
+    font: bold;
+}
+
+
+
+        .app-container.home-active {
+            background: transparent;
+            box-shadow: none;
+        }
+
+        /* --- FIXED ONE-LINE TOP BAR ALIGNMENT --- */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center; 
+            width: 100%;
+            margin-bottom: 25px;
+            padding: 0 4px;
+        }
+
+        .top-logo {
+            width: 110px;
+            height: auto;
+            object-fit: contain;
+            margin-left: -8px;
+        }
+
+        .lang-bar {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .lang-toggle-btn {
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            padding: 6px 12px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .lang-toggle-btn.active {
+            background-color: #21A0D2;
+            color: white;
+            border-color: #21A0D2;
+        }
+
+        .home-active .lang-toggle-btn {
+            border-color: rgba(255, 255, 255, 0.4);
+            background-color: rgba(255, 255, 255, 0.2);
+            color: white;
+        }
+        .home-active .lang-toggle-btn.active {
+            background-color: #ffffff;
+            color: #21A0D2;
+            border-color: #ffffff;
+        }
+
+        /* --- REMODELLED HOME SCREEN STYLES --- */
+        #screen-home {
+            background-color: #e7ebf3;
+            width: 100%;
+            padding: 10px;
+            gap: 25px;
+            pointer-events: auto;
+        }
+
+        #screen-home h1 {
+            color: #1d2271;
+            font-size: 1.6rem;
+            line-height: 1.4;
+        }
+
+        #screen-home .enter-link {
+            background-color: #ffffff;
+            color: #081f52;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            margin-top: 0;
+        }
+
+        #screen-home .enter-link:hover {
+            background-color: #f0f4f8;
+            transform: translateY(-2px);
+        }
+
+        /* --- NAVIGATION BAR --- */
+        .nav-bar {
+            display: none;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            width: 100%;
+            gap: 10px;
+        }
+
+        .nav-btn {
+            flex:1;
+            background-color: #e0e0e0;
+            color: var(--text-color);
+            border: none;
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.2s;
+            font-size: 0.9rem;
+        }
+
+        .nav-btn:hover { background-color: #d0d0d0; }
+
+        /* --- TYPOGRAPHY AND LAYOUT ADJUSTMENTS --- */
+        h1 {
+            color: var(--primary-color);
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+
+        h2 {
+            color: #081f52;
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+            line-height: 1.4;
+        }
+
+        .screen {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+        }
+
+        .screen.active {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+       .enter-link {
+            display: inline-block;
+            background-color: #081f52;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: all 0.2s;
+            width:100%;
+            max-width:250px;
+            text-align:center;
+}
+
+        .enter-link:hover {
+            background-color: #081f52;
+            transform: translateY(-2px);
+        }
+
+        .list-container {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .item-link {
+            display: block;
+            background-color: #f8f9fa;
+            border: 2px solid #e2e8f0;
+            padding: 14px 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 600;
+            font-size: 1.05rem;
+            line-height: 1.5;
+            transition: all 0.2s;
+            text-align: left;
+            word-break:break-word;
+            overflow-wrap:anywhere;
+        }
+
+        .item-link:hover {
+            background-color: #f0f4f8;
+            border-color: var(--primary-color);
+            transform: translateX(4px);
+        }
+
+        .game-link { border-left: 5px solid var(--accent-color); }
+        
+        .game-link iframe {
+            width: 100%;
+            max-width: 100%;
+            min-height: 450px;
+            border-radius: 10px;
+        }
+
+        #game-player-container iframe {
+        width: 100%;
+        height: 70vh;
+        min-height: 420px;
+        border: none;
+        border-radius: 12px;
+        }
+
+        #screen-player {
+        width: 100%;
+        }
+        .chapter-title {
+            font-size: 0.85rem;
+            color: #666;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+            font-weight: bold;
+            line-height: 1.2;
+        }
+
+        /* --- CSR FOOTER IN BOTTOM REGION --- */
+        .csr-footer {
+            margin-top: auto;      /* Pushes the footer safely to the bottom of the flex container */
+            padding-top: 30px;     /* Keeps a healthy distance from the links/buttons above */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            width: 100%;
+            gap: 2px;
+        }
+
+        .csr-text {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* When home screen is active, turns the text white to stand out over the full blue layout */
+        .home-active .csr-text {
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .csr-logo {
+            width: 90px;          /* Clean, explicit size constraint for mobile/web views */
+            height: auto;
+            object-fit: contain;
+            margin-top: 0;
+        }
+
+        .game-buttons{
+                display:flex;
+                justify-content:space-between;
+                align-items:center;
+                margin-top:12px;
+                gap:10px;
+}
+.extra-btn{
+    border:none;
+    padding:8px 14px;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.play-btn{
+    background:#21A0D2;
+    color:white;
+}
+
+.extra-btn{
+    background:#f0f0f0;
+    color:#333;
+    border:1px solid #ccc;
+}
+
+.extra-game-link{
+    display:block;
+    padding:6px 0;
+    color:#21A0D2;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.extra-game-link:hover{
+    text-decoration:underline;
+}
+img{
+    max-width:100%;
+    height:auto;
+    display:block;
+}
+*{
+    max-width:100%;
+}
+        /* --- CLEAN MOBILE OPTIMIZATION OVERRIDES --- */
+        @media (max-width: 480px) {
+            .top-bar{ flex-wrap:wrap; justify-content:center; gap:10px; }
+            body { padding: 10px; }
+            .app-container { padding: 20px 15px; margin-top: 5px; }
+            h1 { font-size: 1.3rem; }
+            h2 { font-size: 1.1rem; }
+            .item-link { font-size: 0.9rem; line-height: 1.4; padding: 12px 14px; }
+            .top-logo { width: 90px; }
+            .lang-bar{ justify-content:center; }
+            .lang-toggle-btn { padding: 5px 10px; font-size: 0.8rem; }
+            .csr-footer { padding-top: 20px; }
+            .csr-logo { width: 100px; }
+            .chapter-title{ font-size:0.75rem; }
+            .game-buttons{ flex-direction:column; }
+            .play-btn,
+            .extra-btn{ width:100%; }
+            .csr-footer{ align-items:center; text-align:center; }
+            .csr-logo{ width:90px; }
+        }
+#txt-app-title{
+    color: #1d2271;
+}
